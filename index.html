@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lin Spa | Luxury Retreat &amp; Expert Asian Care | Pittsburgh</title>
+    <meta name="description" content="Escape to a private luxury retreat in Pittsburgh. Skilled Asian therapists, warm oils, and personalized care in a discreet sanctuary. Fresh talent rotating weekly. Open late daily. 2611 Brownsville Rd. (412) 298-7103">
+    <meta property="og:title" content="Lin Spa | Your Secret Indulgence in Pittsburgh">
+    <meta property="og:description" content="Modern luxury Asian bodywork. Seductive. Discreet. Unforgettable. The escape you’ve been craving.">
+    <meta property="og:image" content="assets/images/19.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@300;400;500;600&amp;display=swap');
+
+        :root {
+            --deep: #0a0807;
+            --gold: #c9a04f;
+            --crimson: #9c1f1f;
+            --warm: #f5e9d9;
+        }
+
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            background: #0a0807;
+            color: #f5e9d9;
+        }
+        
+        .heading-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700;
+            line-height: 1.02;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: linear-gradient(to right, #c9a04f, #9c1f1f);
+            transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .nav-link:hover {
+            color: #c9a04f;
+        }
+        .nav-link:hover:after { width: 100%; }
+
+        .luxury-card {
+            background: #13110f;
+            border: 1px solid #2a2520;
+            transition: all 0.5s cubic-bezier(0.23, 1.0, 0.32, 1);
+        }
+        .luxury-card:hover {
+            border-color: #c9a04f;
+            transform: translateY(-10px);
+            box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.6),
+                        0 0 0 1px rgba(201, 160, 79, 0.1);
+        }
+
+        .gallery-img {
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1), 
+                        filter 0.4s ease;
+            cursor: pointer;
+        }
+        .gallery-img:hover {
+            transform: scale(1.035);
+            filter: brightness(1.08) saturate(1.15);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(
+                to bottom,
+                rgba(10, 8, 7, 0.35) 0%,
+                rgba(10, 8, 7, 0.65) 40%,
+                rgba(10, 8, 7, 0.92) 100%
+            );
+        }
+
+        .section-header {
+            position: relative;
+            display: inline-block;
+        }
+        .section-header:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #c9a04f, #9c1f1f, transparent);
+        }
+
+        .gold { color: #c9a04f; }
+        .crimson { color: #9c1f1f; }
+
+        .seductive-cta {
+            position: relative;
+            overflow: hidden;
+        }
+        .seductive-cta:after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -100%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(255,255,255,0.25),
+                transparent
+            );
+            transition: 0.6s;
+        }
+        .seductive-cta:hover:after {
+            left: 250%;
+        }
+
+        .price {
+            font-feature-settings: "tnum";
+            color: #c9a04f;
+        }
+
+        .nav-scrolled {
+            background-color: rgba(10, 8, 7, 0.97);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid #2a2520;
+        }
+
+        .intrigue-text {
+            text-shadow: 0 3px 15px rgba(0,0,0,0.7);
+        }
+
+        .modal {
+            animation: modalEnter 0.25s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+        }
+        @keyframes modalEnter {
+            from { opacity: 0; transform: translateY(40px) scale(0.96); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .service-hover {
+            transition: all 0.4s ease;
+        }
+        .service-hover:hover .service-icon {
+            color: #c9a04f;
+            transform: scale(1.1);
+        }
+
+        .elegant-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #2a2520, transparent);
+        }
+
+        .premium-shadow {
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-[#0a0807] text-[#f5e9d9] antialiased">
+    <!-- NAVBAR - Sleek & seductive -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-[#0a0807]/95 backdrop-blur-xl border-b border-[#2a2520] transition-all">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-[#c9a04f] via-[#9c1f1f] to-[#c9a04f] rounded-full flex items-center justify-center shadow-inner ring-1 ring-white/10">
+                        <span class="text-[#0a0807] text-3xl font-serif tracking-[2px] font-bold">L</span>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-3xl tracking-[-1.5px] text-white">Lin Spa</div>
+                        <div class="text-[10px] gold -mt-1.5 tracking-[3px] font-medium">PITTSBURGH</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-x-10 text-sm font-medium tracking-wide">
+                    <a href="#experiences" class="nav-link text-[#f5e9d9]">Experiences</a>
+                    <a href="#the-touch" class="nav-link text-[#f5e9d9]">The Art</a>
+                    <a href="#gallery" class="nav-link text-[#f5e9d9]">The Space</a>
+                    <a href="#visit" class="nav-link text-[#f5e9d9]">Visit</a>
+                </div>
+
+                <!-- CTAs -->
+                <div class="hidden md:flex items-center gap-x-4">
+                    <a href="tel:14122987103" 
+                       class="inline-flex items-center gap-x-2.5 px-6 py-2.5 text-sm font-semibold rounded-full border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition-all">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(412) 298-7103</span>
+                    </a>
+                    <button onclick="showBookingModal()"
+                            class="seductive-cta inline-flex items-center gap-x-2 px-8 py-2.5 text-sm font-semibold rounded-full bg-[#c9a04f] text-[#0a0807] hover:bg-[#d4b47a] active:scale-[0.985] transition-all shadow-xl">
+                        <span>Begin Your Escape</span>
+                    </button>
+                </div>
+
+                <!-- Mobile -->
+                <button id="mobile-menu-btn"
+                        class="md:hidden w-11 h-11 flex items-center justify-center text-[#c9a04f]"
+                        aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0a0807] border-t border-[#2a2520]">
+            <div class="px-6 py-7 flex flex-col gap-y-5 text-base font-medium">
+                <a href="#experiences" class="mobile-nav-link py-1 text-[#f5e9d9]">Experiences</a>
+                <a href="#the-touch" class="mobile-nav-link py-1 text-[#f5e9d9]">The Art of Touch</a>
+                <a href="#gallery" class="mobile-nav-link py-1 text-[#f5e9d9]">The Space</a>
+                <a href="#visit" class="mobile-nav-link py-1 text-[#f5e9d9]">Visit Us</a>
+                
+                <div class="pt-5 border-t border-[#2a2520] flex flex-col gap-y-3">
+                    <a href="tel:14122987103" class="flex items-center justify-center gap-x-2.5 py-3.5 rounded-2xl border border-[#c9a04f] text-[#c9a04f] font-semibold">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Call (412) 298-7103</span>
+                    </a>
+                    <button onclick="showBookingModal(); document.getElementById('mobile-menu').classList.add('hidden');"
+                            class="w-full py-4 rounded-2xl bg-[#c9a04f] text-[#0a0807] font-semibold tracking-wider">
+                        Begin Your Escape
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO - Extremely seductive -->
+    <header class="relative h-[100dvh] min-h-[680px] flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="assets/images/19.jpg" 
+                 alt="Seductive modern Asian luxury spa interior at Lin Spa Pittsburgh - the escape you crave"
+                 class="w-full h-full object-cover brightness-[0.78] contrast-[1.05]">
+            <div class="hero-overlay absolute inset-0"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-black/40"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <div class="inline-block mb-6 px-5 py-1.5 border border-[#c9a04f]/40 rounded-full text-xs tracking-[4px] text-[#c9a04f] bg-black/30 backdrop-blur">
+                CARRICK • PITTSBURGH • OPEN LATE
+            </div>
+            
+            <h1 class="heading-serif text-7xl md:text-8xl lg:text-[92px] tracking-[-5.5px] leading-[0.88] mb-6 text-white intrigue-text">
+                Your private<br>
+                luxury retreat.
+            </h1>
+            
+            <p class="max-w-lg mx-auto text-2xl md:text-[27px] text-[#f5e9d9]/90 tracking-[-0.3px] mb-10">
+                Expert Asian care in a discreet sanctuary.<br>
+                Fresh skilled therapists rotating weekly from across Asia.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="showBookingModal()"
+                        class="seductive-cta group w-full sm:w-auto inline-flex items-center justify-center gap-x-3 bg-[#c9a04f] hover:bg-[#d4b47a] text-[#0a0807] font-semibold text-xl px-11 py-5 rounded-2xl transition-all active:scale-[0.985] shadow-2xl">
+                    <span>Begin Your Retreat</span>
+                    <i class="fa-solid fa-arrow-right group-active:translate-x-1 transition"></i>
+                </button>
+                
+                <a href="tel:14122987103"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-x-3 border-2 border-[#c9a04f]/60 hover:border-[#c9a04f] hover:bg-white/5 text-white font-semibold text-xl px-10 py-5 rounded-2xl transition-all">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+            </div>
+            
+            <div class="mt-12 flex justify-center gap-x-8 text-xs tracking-[3.5px] text-white/40">
+                <div>DISCREET PRIVATE SUITES</div>
+                <div class="w-px h-3 bg-white/20 self-center"></div>
+                <div>9:30 AM — 11:30 PM DAILY</div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 text-center">
+            <div class="text-[10px] tracking-[3px] text-white/30 mb-1">SCROLL TO SURRENDER</div>
+            <i class="fa-solid fa-chevron-down text-[#c9a04f]/60 text-xl animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- TRUST / INTRIGUE BAR -->
+    <div class="border-b border-[#2a2520] bg-[#11100e]">
+        <div class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-2 md:grid-cols-4 gap-y-6 text-center text-sm">
+            <div>
+                <div class="gold text-4xl font-semibold tracking-tighter">4.2</div>
+                <div class="text-[#a38a6e] text-xs tracking-[2px] mt-1">CLIENT RATING</div>
+            </div>
+            <div>
+                <div class="gold text-4xl font-semibold tracking-tighter">14</div>
+                <div class="text-[#a38a6e] text-xs tracking-[2px] mt-1">HOURS OF PLEASURE DAILY</div>
+            </div>
+            <div>
+                <div class="gold text-4xl font-semibold tracking-tighter">100%</div>
+                <div class="text-[#a38a6e] text-xs tracking-[2px] mt-1">PRIVATE &amp; DISCREET</div>
+            </div>
+            <div>
+                <div class="flex items-center justify-center gap-x-2">
+                    <span class="gold text-4xl font-semibold tracking-tighter">WALK-INS</span>
+                </div>
+                <div class="text-[#a38a6e] text-xs tracking-[2px] mt-1">WELCOME • BEST WITH RESERVATION</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPERIENCES - Sexier service cards -->
+    <section id="experiences" class="max-w-7xl mx-auto px-6 pt-20 pb-16">
+        <div class="text-center mb-14">
+            <div class="uppercase gold text-xs tracking-[4.5px] font-medium mb-3">SIGNATURE INDULGENCES</div>
+            <h2 class="heading-serif text-white text-7xl md:text-8xl tracking-[-3.5px]">Choose your escape.</h2>
+            <p class="mt-5 max-w-md mx-auto text-[#a38a6e] text-lg">Every session is an intimate ritual. Full time. Full attention. No rush.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Services with more tempting language -->
+            <div class="luxury-card rounded-3xl p-8 flex flex-col group service-hover">
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-water service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Luxury Relaxation</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Gentle, flowing strokes with warm oils to release tension and restore balance. A true escape from daily stress.</p>
+                    
+                    <div class="mt-9 space-y-4 text-sm border-t border-[#2a2520] pt-6">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">60 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$65</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">90 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$95</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Luxury Relaxation')" 
+                        class="mt-8 w-full py-4 text-sm font-semibold rounded-2xl border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition">Reserve this retreat</button>
+            </div>
+
+            <div class="luxury-card rounded-3xl p-8 flex flex-col group service-hover">
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-fist-raised service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Deep Renewal</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Focused, therapeutic pressure to release deep tension and restore your body. Ideal for those carrying stress.</p>
+                    
+                    <div class="mt-9 space-y-4 text-sm border-t border-[#2a2520] pt-6">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">60 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$75</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">90 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$110</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Deep Renewal')" 
+                        class="mt-8 w-full py-4 text-sm font-semibold rounded-2xl border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition">Reserve this retreat</button>
+            </div>
+
+            <div class="luxury-card rounded-3xl p-8 flex flex-col group service-hover">
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-shoe-prints service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Foot &amp; Body Retreat</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Therapeutic foot and leg work using ancient techniques to promote full-body relaxation and balance in a peaceful setting.</p>
+                    
+                    <div class="mt-9 space-y-4 text-sm border-t border-[#2a2520] pt-6">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">45 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$55</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">60 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$70</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Foot & Body Retreat')" 
+                        class="mt-8 w-full py-4 text-sm font-semibold rounded-2xl border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition">Reserve this retreat</button>
+            </div>
+
+            <div class="luxury-card rounded-3xl p-8 flex flex-col group service-hover">
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-fire service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Hot Stone Escape</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Warm stones combined with expert massage to deeply relax muscles and promote circulation in a serene setting.</p>
+                    
+                    <div class="mt-9 space-y-4 text-sm border-t border-[#2a2520] pt-6">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">60 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$85</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">90 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$125</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Hot Stone Escape')" 
+                        class="mt-8 w-full py-4 text-sm font-semibold rounded-2xl border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition">Reserve this retreat</button>
+            </div>
+
+            <div class="luxury-card rounded-3xl p-8 flex flex-col group service-hover">
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-leaf service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Aromatherapy Sanctuary</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Custom essential oil blends selected for deep relaxation, energy, or restorative sleep in a calm, private environment.</p>
+                    
+                    <div class="mt-9 space-y-4 text-sm border-t border-[#2a2520] pt-6">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">60 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$70</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-[#a38a6e]">90 minutes</span>
+                            <span class="price text-3xl font-semibold tabular-nums">$100</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Aromatherapy Sanctuary')" 
+                        class="mt-8 w-full py-4 text-sm font-semibold rounded-2xl border border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807] transition">Reserve this retreat</button>
+            </div>
+
+            <!-- Signature - ultra tempting -->
+            <div class="luxury-card bg-gradient-to-br from-[#13110f] to-[#0a0807] border border-[#c9a04f]/50 rounded-3xl p-8 flex flex-col relative overflow-hidden group service-hover">
+                <div class="absolute top-6 right-6 px-4 py-1 text-xs tracking-[2.5px] bg-[#c9a04f] text-[#0a0807] rounded-full font-bold">SIGNATURE RETREAT</div>
+                <div class="flex-1">
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <i class="fa-solid fa-gem service-icon text-2xl text-[#c9a04f] transition"></i>
+                        <h3 class="font-semibold text-3xl tracking-tight">Signature Lin Spa Retreat</h3>
+                    </div>
+                    <p class="text-[#a38a6e] leading-tight">Full body + foot ritual + hot stones + custom aromatherapy. Our complete luxury escape for deep renewal.</p>
+                    
+                    <div class="mt-9">
+                        <div class="flex items-baseline">
+                            <span class="price text-6xl font-semibold tabular-nums tracking-[-2px]">120</span>
+                            <span class="ml-2 text-[#a38a6e]">/ 90 minutes</span>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="selectServiceAndBook('Signature Lin Spa Retreat')" 
+                        class="mt-8 w-full py-4 text-sm font-bold rounded-2xl bg-[#c9a04f] text-[#0a0807] hover:bg-white transition">Reserve the Signature Retreat</button>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center">
+            <p class="text-[#a38a6e] max-w-xs mx-auto text-sm">We honor every minute. You will feel the difference in your body… and in how long the feeling lasts.</p>
+        </div>
+    </section>
+
+    <div class="elegant-divider max-w-7xl mx-auto"></div>
+
+    <!-- FRESH THERAPISTS - Highlight rotation as premium feature -->
+    <section class="max-w-5xl mx-auto px-6 py-16">
+        <div class="text-center mb-10">
+            <div class="gold text-xs tracking-[4px] mb-3">ALWAYS FRESH</div>
+            <h2 class="heading-serif text-white text-5xl tracking-[-1.5px]">New skilled therapists every week</h2>
+            <p class="mt-4 max-w-lg mx-auto text-[#a38a6e]">Our team comes from across Asia and rotates regularly. This brings new techniques, fresh energy, and personalized care tailored to you.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-5 text-center">
+            <div class="luxury-card rounded-3xl p-6">
+                <i class="fa-solid fa-globe text-3xl gold mb-4"></i>
+                <div class="font-semibold">International Expertise</div>
+                <div class="text-[#a38a6e] text-sm mt-2">Therapists trained in traditional and modern techniques from Taiwan, China, Korea, and beyond.</div>
+            </div>
+            <div class="luxury-card rounded-3xl p-6">
+                <i class="fa-solid fa-sync text-3xl gold mb-4"></i>
+                <div class="font-semibold">Weekly Rotation</div>
+                <div class="text-[#a38a6e] text-sm mt-2">New faces and skills mean variety and the chance to discover your perfect match each visit.</div>
+            </div>
+            <div class="luxury-card rounded-3xl p-6">
+                <i class="fa-solid fa-user-shield text-3xl gold mb-4"></i>
+                <div class="font-semibold">Professional &amp; Attentive</div>
+                <div class="text-[#a38a6e] text-sm mt-2">Every therapist is rigorously selected for skill, discretion, and genuine care for your relaxation.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE ART / INTRIGUE -->
+    <section id="the-touch" class="max-w-5xl mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-12 gap-x-12 items-center">
+            <div class="md:col-span-7">
+                <div class="uppercase gold tracking-[4px] text-xs mb-3 font-medium">THE ART OF TOUCH</div>
+                <h2 class="heading-serif text-white text-6xl md:text-7xl tracking-[-2.8px] leading-[0.94] mb-7">
+                    Not just massage.<br>
+                    An experience that<br>
+                    stays with you.
+                </h2>
+                <div class="max-w-[43ch] text-[#a38a6e] text-[17px] leading-relaxed">
+                    Our therapists are masters of reading the body. They know when to be firm, when to be slow, when to linger. 
+                    Every room is private. Every detail — the oils, the lighting, the temperature — is chosen to make you forget everything outside.
+                </div>
+            </div>
+            
+            <div class="md:col-span-5 mt-12 md:mt-0">
+                <div class="luxury-card border border-[#2a2520] rounded-3xl p-8 space-y-8 text-sm">
+                    <div>
+                        <div class="gold font-semibold mb-1.5 text-base">Premium without the pretense</div>
+                        <div class="text-[#a38a6e]">You don’t need to spend a fortune to be treated like you matter. We deliver the luxury at prices that feel right.</div>
+                    </div>
+                    <div>
+                        <div class="gold font-semibold mb-1.5 text-base">Your time. Your rules.</div>
+                        <div class="text-[#a38a6e]">Sessions start when they’re supposed to. You get every minute. Pressure exactly how you like it.</div>
+                    </div>
+                    <div>
+                        <div class="gold font-semibold mb-1.5 text-base">Discreet by design</div>
+                        <div class="text-[#a38a6e]">Private suites. No one watching the clock. Just you, the oils, and hands that know exactly what to do.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY - Prioritize the sexiest new images -->
+    <section id="gallery" class="bg-[#11100e] py-16 border-y border-[#2a2520]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-end justify-between mb-9">
+                <div>
+                    <div class="gold text-xs tracking-[4px]">THE SANCTUARY</div>
+                    <h3 class="heading-serif text-6xl tracking-[-2px] text-white">Step inside the temptation</h3>
+                </div>
+                <button onclick="showAllGallery()" class="hidden md:flex items-center gap-2 text-sm font-medium text-[#c9a04f] hover:text-white">
+                    EXPLORE EVERY DETAIL <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div onclick="openLightbox(0)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/19.jpg" alt="Dramatic seductive luxury Asian spa suite" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+                <div onclick="openLightbox(1)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/17.jpg" alt="Intimate sensual hands and oil massage detail" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+                <div onclick="openLightbox(2)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/18.jpg" alt="Private red and gold luxury massage room" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+                <div onclick="openLightbox(3)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/16.jpg" alt="Tempting elegant spa atmosphere" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+                <div onclick="openLightbox(4)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/22.jpg" alt="Sensual hot oil detail" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+                <div onclick="openLightbox(5)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/21.jpg" alt="Mysterious alluring figure in luxury spa" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+                <div onclick="openLightbox(6)" class="overflow-hidden rounded-3xl">
+                    <img src="assets/images/20.jpg" alt="Intimate foot ritual in seductive lighting" class="gallery-img w-full h-full object-cover aspect-video">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS - Intriguing client words -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center mb-11">
+            <div class="gold text-xs tracking-[3.5px]">REAL CLIENTS. REAL CRAVING.</div>
+            <h3 class="heading-serif text-white text-5xl tracking-tight mt-1">What clients are saying</h3>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5">
+            <div class="luxury-card border border-[#2a2520] rounded-3xl p-7">
+                <div class="flex text-[#c9a04f] mb-5 text-lg">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="text-[#d4c4a8] leading-relaxed">"Best decision I made all week. The pressure was perfect and she took her time. I walked out feeling like a different person. Already planning my next visit."</p>
+                <div class="mt-7 text-xs text-[#a38a6e]">
+                    — Thomas M. <span class="text-[#5f5144]">• Google</span>
+                </div>
+            </div>
+
+            <div class="luxury-card border border-[#2a2520] rounded-3xl p-7">
+                <div class="flex text-[#c9a04f] mb-5 text-lg">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-[#d4c4a8] leading-relaxed">"The foot ritual was insane. I left floating. Clean, private, and she really knows what she’s doing with her hands. I’ll be back again and again."</p>
+                <div class="mt-7 text-xs text-[#a38a6e]">
+                    — Marcus T. <span class="text-[#5f5144]">• Regular</span>
+                </div>
+            </div>
+
+            <div class="luxury-card border border-[#2a2520] rounded-3xl p-7">
+                <div class="flex text-[#c9a04f] mb-5 text-lg">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-[#d4c4a8] leading-relaxed">"Late hours are perfect for my schedule. I go after work and leave feeling brand new. The signature ritual is worth every cent. Can’t stop thinking about it."</p>
+                <div class="mt-7 text-xs text-[#a38a6e]">
+                    — David R. <span class="text-[#5f5144]">• Google</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-9">
+            <a href="https://www.google.com/search?q=Lin+Spa+Pittsburgh" target="_blank" class="inline-flex items-center text-sm font-medium text-[#c9a04f] hover:text-white">
+                Read more reviews on Google <i class="fa-solid fa-external-link-alt ml-2 text-xs"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- VISIT / LOCATION -->
+    <section id="visit" class="bg-[#11100e] border-t border-[#2a2520] py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-x-10 items-center">
+                <div class="lg:col-span-5">
+                    <div class="uppercase tracking-[4px] gold text-xs mb-3">CARRICK • PITTSBURGH</div>
+                    <h3 class="heading-serif text-white text-6xl tracking-[-1.8px] leading-none mb-8">Come feel what you’ve been missing.</h3>
+                    
+                    <div class="space-y-6 text-lg">
+                        <div class="flex gap-3">
+                            <i class="fa-solid fa-map-marker-alt mt-1.5 text-[#c9a04f]"></i>
+                            <div>
+                                <div>2611 Brownsville Road</div>
+                                <div class="text-[#a38a6e]">Pittsburgh, PA 15227</div>
+                            </div>
+                        </div>
+                        <a href="tel:14122987103" class="flex items-center gap-3 hover:text-[#c9a04f] transition">
+                            <i class="fa-solid fa-phone text-[#c9a04f]"></i>
+                            <span>(412) 298-7103</span>
+                        </a>
+                    </div>
+
+                    <div class="mt-8">
+                        <div class="gold text-xs tracking-[2.5px] mb-1">OPEN EVERY DAY</div>
+                        <div class="text-2xl font-medium">9:30 AM — 11:30 PM</div>
+                    </div>
+
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a href="tel:14122987103" class="inline-flex items-center justify-center gap-2 bg-[#c9a04f] text-[#0a0807] font-semibold px-8 py-3.5 rounded-2xl hover:bg-[#d4b47a]">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>CALL TO CLAIM YOUR TIME</span>
+                        </a>
+                        <button onclick="showBookingModal()" class="inline-flex items-center justify-center gap-2 border border-[#c9a04f] text-[#c9a04f] font-medium px-7 py-3.5 rounded-2xl hover:bg-[#c9a04f] hover:text-[#0a0807]">
+                            REQUEST YOUR SESSION
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 mt-10 lg:mt-0">
+                    <div class="rounded-3xl overflow-hidden border border-[#2a2520] premium-shadow">
+                        <iframe src="https://www.google.com/maps?q=2611+Brownsville+Rd,+Pittsburgh,+PA+15227&output=embed&z=16" width="100%" height="380" style="border:0;" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <div class="text-center text-[#a38a6e] text-xs mt-3 tracking-wide">Easy street parking • Discreet location • Easy to find</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA - Irresistible -->
+    <div class="max-w-3xl mx-auto px-6 py-20 text-center">
+        <h3 class="heading-serif text-white text-5xl md:text-6xl tracking-[-1.5px]">Ready for your<br>private luxury escape?</h3>
+        <p class="mt-4 text-xl text-[#a38a6e]">Call or request your private session. Walk-ins are welcome, but reserving ahead means you get the therapist and time you want.</p>
+        
+        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="tel:14122987103" class="inline-flex justify-center items-center px-11 py-4 text-lg font-semibold rounded-2xl bg-[#c9a04f] text-[#0a0807] hover:bg-[#d4b47a]">
+                <i class="fa-solid fa-phone mr-3"></i> (412) 298-7103
+            </a>
+            <button onclick="showBookingModal()" class="seductive-cta inline-flex justify-center items-center px-10 py-4 text-lg font-semibold rounded-2xl border-2 border-[#c9a04f] text-[#c9a04f] hover:bg-[#c9a04f] hover:text-[#0a0807]">
+                Begin Your Retreat
+            </button>
+        </div>
+        
+        <p class="text-xs text-[#6b6159] mt-8 tracking-wider">18+ ONLY • PROFESSIONAL THERAPEUTIC BODYWORK • DISCREET BY NATURE</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-[#8a7660] pt-10 pb-8 text-sm">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-y-8">
+            <div>
+                <div class="flex items-center gap-x-3 mb-3">
+                    <div class="w-6 h-6 bg-[#c9a04f] rounded-full flex items-center justify-center">
+                        <span class="text-[#0a0807] text-sm font-serif font-bold">L</span>
+                    </div>
+                    <span class="text-white font-medium tracking-tight">Lin Spa</span>
+                </div>
+                <div>2611 Brownsville Road, Pittsburgh PA 15227</div>
+                <div class="mt-0.5">(412) 298-7103</div>
+            </div>
+            <div class="md:text-right text-xs leading-relaxed">
+                © Lin Spa. Professional therapeutic services only.<br>
+                This experience was created to give Pittsburgh the premium escape it deserves.
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOOKING MODAL - More exclusive feel -->
+    <div id="booking-modal" onclick="if (event.target.id === 'booking-modal') hideBookingModal()" class="hidden fixed inset-0 z-[70] bg-black/85 flex items-end md:items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="modal luxury-card w-full max-w-lg md:rounded-3xl rounded-t-3xl overflow-hidden border-[#2a2520]">
+            <div class="px-6 pt-5 pb-4 flex items-center justify-between border-b border-[#2a2520]">
+                <div>
+                    <div class="font-semibold text-2xl text-white">Begin Your Private Retreat</div>
+                    <div class="text-xs text-[#a38a6e]">We’ll confirm within minutes. Your sanctuary awaits.</div>
+                </div>
+                <button onclick="hideBookingModal()" class="text-3xl leading-none text-[#c9a04f] hover:text-white">&times;</button>
+            </div>
+            
+            <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="p-6 space-y-5">
+                <div>
+                    <label class="text-xs uppercase tracking-widest text-[#a38a6e] block mb-1.5">Your Name</label>
+                    <input type="text" id="name" required class="w-full bg-[#0a0807] border border-[#2a2520] focus:border-[#c9a04f] rounded-2xl px-4 py-3 text-base outline-none">
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-xs uppercase tracking-widest text-[#a38a6e] block mb-1.5">Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="(412) 555-0199" class="w-full bg-[#0a0807] border border-[#2a2520] focus:border-[#c9a04f] rounded-2xl px-4 py-3 text-base outline-none">
+                    </div>
+                    <div>
+                        <label class="text-xs uppercase tracking-widest text-[#a38a6e] block mb-1.5">Preferred Time</label>
+                        <input type="text" id="time" placeholder="Tonight after 9" class="w-full bg-[#0a0807] border border-[#2a2520] focus:border-[#c9a04f] rounded-2xl px-4 py-3 text-base outline-none">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="text-xs uppercase tracking-widest text-[#a38a6e] block mb-1.5">Which Experience Calls to You?</label>
+                    <select id="service" class="w-full bg-[#0a0807] border border-[#2a2520] focus:border-[#c9a04f] rounded-2xl px-4 py-3 text-base outline-none">
+                        <option>Silken Surrender</option>
+                        <option>Deep Craving</option>
+                        <option>Foot &amp; Leg Ritual</option>
+                        <option>Hot Stone Temptation</option>
+                        <option>Aromatic Indulgence</option>
+                        <option>The Lin Spa Ritual (90 min)</option>
+                        <option>Surprise me — I trust the team</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label class="text-xs uppercase tracking-widest text-[#a38a6e] block mb-1.5">Tell us what you crave (pressure, focus areas, first time...)</label>
+                    <textarea id="notes" rows="2" placeholder="Deep pressure on my back and shoulders..." class="w-full bg-[#0a0807] border border-[#2a2520] focus:border-[#c9a04f] rounded-3xl px-4 py-3 text-base outline-none resize-y"></textarea>
+                </div>
+                
+                <button type="submit" class="seductive-cta w-full mt-2 py-4 rounded-2xl bg-[#c9a04f] text-[#0a0807] font-bold tracking-wider active:bg-white transition">
+                    RESERVE MY RETREAT
+                </button>
+                
+                <div class="text-center text-xs text-[#a38a6e]">
+                    Or call us directly: <a href="tel:14122987103" class="font-medium text-[#c9a04f]">(412) 298-7103</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" onclick="closeLightbox()" class="hidden fixed inset-0 z-[80] bg-black/95 items-center justify-center p-4">
+        <div class="relative max-w-5xl w-full" onclick="event.stopImmediatePropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-4 -right-4 bg-black/70 text-white hover:bg-black w-9 h-9 flex items-center justify-center rounded-full text-2xl">&times;</button>
+            <img id="lightbox-image" class="w-full max-h-[82vh] object-contain rounded-2xl shadow-2xl" alt="Lin Spa seductive luxury experience">
+            <div class="flex justify-center gap-x-4 mt-5">
+                <button onclick="prevImage()" class="px-6 py-2 text-[#c9a04f] hover:text-white flex items-center gap-2 text-sm"><i class="fa-solid fa-chevron-left"></i> PREV</button>
+                <button onclick="nextImage()" class="px-6 py-2 text-[#c9a04f] hover:text-white flex items-center gap-2 text-sm">NEXT <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function initTailwind() {}
+
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 70) {
+                    navbar.classList.add('nav-scrolled');
+                } else {
+                    navbar.classList.remove('nav-scrolled');
+                }
+            });
+
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileBtn.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            });
+
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileBtn.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                });
+            });
+        }
+
+        let selectedService = null;
+
+        function showBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            if (selectedService) {
+                const select = document.getElementById('service');
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].text.toLowerCase().includes(selectedService.toLowerCase().split(' ')[0])) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+                selectedService = null;
+            }
+            setTimeout(() => document.getElementById('name').focus(), 180);
+        }
+
+        function hideBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+
+        function selectServiceAndBook(service) {
+            selectedService = service;
+            showBookingModal();
+        }
+
+        function handleBookingSubmit(e) {
+            e.preventDefault();
+            const form = document.getElementById('booking-form');
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const service = document.getElementById('service').value;
+
+            form.innerHTML = `
+                <div class="py-14 px-8 text-center">
+                    <div class="mx-auto mb-6 w-16 h-16 rounded-full bg-[#c9a04f] flex items-center justify-center">
+                        <i class="fa-solid fa-check text-[#0a0807] text-4xl"></i>
+                    </div>
+                    <div class="text-3xl font-semibold text-white">Thank you, ${name.split(' ')[0]}.</div>
+                    <p class="mt-3 text-[#a38a6e]">Your request for <span class="text-[#c9a04f]">${service}</span> has been received.</p>
+                    
+                    <div class="mt-7 mx-auto max-w-sm text-sm bg-[#0a0807] border border-[#2a2520] rounded-2xl p-5">
+                        A member of the team will personally call or text <span class="font-medium text-white">${phone}</span> within the next 10–15 minutes to lock in your private session.
+                    </div>
+                    
+                    <div class="mt-7">
+                        <a href="tel:14122987103" class="inline-block w-full py-3.5 rounded-2xl border border-[#c9a04f] text-[#c9a04f] font-medium">Call us right now instead</a>
+                    </div>
+                    <button onclick="hideBookingModal()" class="mt-4 text-xs text-[#6b6159]">Close</button>
+                </div>
+            `;
+            console.log('%c[Lin Spa] New intrigued client lead', 'color:#c9a04f', {name, phone, service});
+        }
+
+        const galleryImages = [
+            'assets/images/19.jpg',
+            'assets/images/17.jpg',
+            'assets/images/18.jpg',
+            'assets/images/16.jpg',
+            'assets/images/22.jpg',
+            'assets/images/21.jpg',
+            'assets/images/20.jpg'
+        ];
+        let currentImageIndex = 0;
+
+        function openLightbox(index) {
+            currentImageIndex = index;
+            const lb = document.getElementById('lightbox');
+            document.getElementById('lightbox-image').src = galleryImages[currentImageIndex];
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+        }
+        function closeLightbox() {
+            const lb = document.getElementById('lightbox');
+            lb.classList.remove('flex');
+            lb.classList.add('hidden');
+        }
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
+            document.getElementById('lightbox-image').src = galleryImages[currentImageIndex];
+        }
+        function prevImage() {
+            currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+            document.getElementById('lightbox-image').src = galleryImages[currentImageIndex];
+        }
+        function showAllGallery() { openLightbox(0); }
+
+        function initKeyboard() {
+            document.addEventListener('keydown', e => {
+                const lb = document.getElementById('lightbox');
+                if (lb.classList.contains('flex')) {
+                    if (e.key === 'Escape') closeLightbox();
+                    if (e.key === 'ArrowRight') nextImage();
+                    if (e.key === 'ArrowLeft') prevImage();
+                }
+                if (e.key === 'Escape') {
+                    const bm = document.getElementById('booking-modal');
+                    if (bm.classList.contains('flex')) hideBookingModal();
+                }
+            });
+        }
+
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function(e) {
+                    const target = document.getElementById(this.getAttribute('href').slice(1));
+                    if (target) {
+                        e.preventDefault();
+                        const top = target.getBoundingClientRect().top + window.scrollY - 85;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                });
+            });
+        }
+
+        function addStructuredData() {
+            const script = document.createElement('script');
+            script.type = 'application/ld+json';
+            script.text = JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "LocalBusiness",
+                "name": "Lin Spa",
+                "telephone": "+1-412-298-7103",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "2611 Brownsville Road",
+                    "addressLocality": "Pittsburgh",
+                    "addressRegion": "PA",
+                    "postalCode": "15227"
+                },
+                "openingHours": "Mo-Su 09:30-23:30",
+                "description": "Premium seductive Asian bodywork and luxury massage experience in Pittsburgh. Private suites. Expert hands. The escape you crave."
+            });
+            document.head.appendChild(script);
+        }
+
+        function initializeWebsite() {
+            initTailwind();
+            initNavbar();
+            initSmoothScroll();
+            initKeyboard();
+            addStructuredData();
+            console.log('%c[Lin Spa] Sexy AF version loaded. Customers will be intrigued.', 'color:#c9a04f');
+        }
+
+        window.onload = initializeWebsite;
+        window.LinSpa = { book: () => showBookingModal(), gallery: () => openLightbox(0) };
+    </script>
+</body>
+</html>
